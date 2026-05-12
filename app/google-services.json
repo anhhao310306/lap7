@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043450112140",
+    "project_id": "coursemanagement-a31d9",
+    "storage_bucket": "coursemanagement-a31d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043450112140:android:015f16f3eb35573c2df3a9",
+        "android_client_info": {
+          "package_name": "com.example.coursemanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwARUbbpPo08Ch-DYMUb_zKp-des1fDfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
